@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <title>Quiz AWS · ESPOL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-dot" aria-hidden="true"></span>AWS Student Builder Group · ESPOL</div>
+      <div id="score-chip" class="chip" hidden>⭐ <span id="score-live">0</span> pts</div>
+    </header>
+
+    <section id="screen-start" class="screen card hero">
+      <div class="hero-icon" aria-hidden="true">☁️</div>
+      <h1>Elige el servicio<br><span class="grad">correcto de AWS</span></h1>
+      <p class="lead">8 escenarios reales. Si aciertas, sumas puntos. Si fallas, ¡toca hacer sentadillas!</p>
+      <ul class="pills" aria-label="Servicios">
+        <li>S3</li><li>Lambda</li><li>EC2</li><li>DynamoDB</li><li>CloudWatch</li><li>RDS</li><li>IAM</li>
+      </ul>
+      <button id="btn-start" class="btn btn-primary" type="button">Empezar</button>
+    </section>
+
+    <section id="screen-question" class="screen card" hidden>
+      <div class="progress-wrap">
+        <p id="progress" class="progress"></p>
+        <div class="bar" aria-hidden="true"><div id="bar-fill" class="bar-fill"></div></div>
+      </div>
+      <h2 id="scenario" class="scenario"></h2>
+      <div id="options" class="options"></div>
+      <div id="feedback" class="feedback" aria-live="polite" hidden>
+        <p id="feedback-title" class="feedback-title"></p>
+        <p id="feedback-text"></p>
+        <button id="btn-next" class="btn btn-primary" type="button">Siguiente</button>
+      </div>
+    </section>
+
+    <section id="screen-results" class="screen card hero" hidden>
+      <div id="result-icon" class="hero-icon" aria-hidden="true">🏆</div>
+      <h2>Resultado final</h2>
+      <p id="score" class="score"></p>
+      <p id="result-message" class="lead"></p>
+      <button id="btn-restart" class="btn btn-primary" type="button">Volver a jugar</button>
+    </section>
+  </main>
+
+  <div id="meme-overlay" class="meme-overlay" role="alertdialog" aria-modal="true" aria-labelledby="meme-message" hidden>
+    <div class="meme-frame"><img id="meme-img" class="meme-img" src="" alt=""></div>
+    <p id="meme-message" class="meme-message">¡Reto desbloqueado! Haz 5 sentadillas para continuar</p>
+    <button id="btn-squats" class="btn btn-primary" type="button">Ya hice las 5</button>
+  </div>
+
+  <script src="data/questions.js"></script>
+  <script src="data/memes.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

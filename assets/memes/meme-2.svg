@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Meme de ejemplo 2">
+  <rect width="400" height="400" fill="#81d4fa"/>
+  <text x="200" y="60" font-family="Arial Black, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1b1b1b">la nube al ver tu respuesta</text>
+  <ellipse cx="200" cy="200" rx="120" ry="70" fill="#ffffff"/>
+  <circle cx="130" cy="210" r="50" fill="#ffffff"/>
+  <circle cx="270" cy="210" r="50" fill="#ffffff"/>
+  <circle cx="165" cy="190" r="12" fill="#1b1b1b"/>
+  <circle cx="235" cy="190" r="12" fill="#1b1b1b"/>
+  <ellipse cx="200" cy="235" rx="16" ry="22" fill="#1b1b1b"/>
+  <text x="200" y="350" font-family="Arial Black, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1b1b1b">¿en serio?</text>
+  <text x="200" y="385" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#37474f">[meme de ejemplo, reemplazar]</text>
+</svg>

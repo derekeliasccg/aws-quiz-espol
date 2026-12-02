@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Meme de ejemplo 1">
+  <rect width="400" height="400" fill="#ffb347"/>
+  <text x="200" y="60" font-family="Arial Black, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1b1b1b">cuando elegiste EC2</text>
+  <rect x="130" y="110" width="140" height="170" rx="12" fill="#37474f"/>
+  <rect x="145" y="130" width="110" height="18" rx="4" fill="#90a4ae"/>
+  <rect x="145" y="160" width="110" height="18" rx="4" fill="#90a4ae"/>
+  <circle cx="165" cy="240" r="8" fill="#ef5350"/>
+  <path d="M262 120 q10 22 0 34 q-10 -12 0 -34z" fill="#4fc3f7"/>
+  <text x="200" y="350" font-family="Arial Black, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1b1b1b">y era Lambda</text>
+  <text x="200" y="385" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#5d4037">[meme de ejemplo, reemplazar]</text>
+</svg>

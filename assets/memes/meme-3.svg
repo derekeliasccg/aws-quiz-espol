@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Meme de ejemplo 3">
+  <rect width="400" height="400" fill="#a5d6a7"/>
+  <text x="200" y="60" font-family="Arial Black, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1b1b1b">tu bucket público</text>
+  <path d="M140 140 h120 l-14 140 h-92z" fill="#8d6e63"/>
+  <ellipse cx="200" cy="140" rx="60" ry="14" fill="#a1887f"/>
+  <path d="M255 150 q60 20 70 90 q-50 -30 -75 -50z" fill="#4fc3f7"/>
+  <text x="200" y="350" font-family="Arial Black, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1b1b1b">todo se derramó</text>
+  <text x="200" y="385" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#33691e">[meme de ejemplo, reemplazar]</text>
+</svg>
